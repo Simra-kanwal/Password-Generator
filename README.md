@@ -4,24 +4,24 @@ A responsive Password Generator App built with React.js, JavaScript, and Tailwin
 This project generates random passwords and copy that password for user. I practiced React.js 
 concepts such as state management, event handling, conditional rendering, and component-based UI design in this project.
 
-# 🚀 Features
+## 🚀 Features
 Generate strong random passwords
-Include:
-✅ Numbers
-✅ Symbols
-Copy password to clipboard
-Responsive design for mobile and desktop
-Clean and modern UI
-Built using React Hooks
+Include: <br>
+✅ Numbers <br>
+✅ Symbols <br>
+Copy password to clipboard <br>
+Responsive design for mobile and desktop <br>
+Clean and modern UI <br>
+Built using React Hooks <br>
 
-# 🛠️ Technologies Used
-React.js
-JavaScript (ES6+)
-Tailwind CSS
-HTML5
-CSS3
+## 🛠️ Technologies Used
+React.js <br>
+JavaScript (ES6+) <br>
+Tailwind CSS <br>
+HTML5 <br>
+CSS3 <br>
 
-# ⚙️ Installation & Setup
+## ⚙️ Installation & Setup
 
 ### Clone the repository:
 
